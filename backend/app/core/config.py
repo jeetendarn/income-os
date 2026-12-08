@@ -7,6 +7,7 @@ class Settings(BaseSettings):
     jwt_secret: str = "dev-secret-change-me-dev-secret-change-me"
     app_login_email: str = "abc@abc"
     app_login_password: str = "abc"
+    static_dir: str = ""
     cors_origins: str = "http://localhost:5173"
 
     @property

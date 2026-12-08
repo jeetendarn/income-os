@@ -15,5 +15,3 @@ FastAPI + SQLAlchemy backend, React/TypeScript/Vite/Recharts frontend, Postgres 
 
 ## Update: simple single-user login
 Login is built in (default `abc@abc` / `abc`, set via APP_LOGIN_EMAIL / APP_LOGIN_PASSWORD). Locally data is stored in `backend/incomeos.db` (SQLite file; back it up by copying it). CHANGE the login and JWT_SECRET before hosting, and use hosted Postgres (DATABASE_URL) there, because Render's free disk is wiped on redeploy.
-
-
