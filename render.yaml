@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: income-os
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - {key: DATABASE_URL, sync: false}
+      - {key: APP_LOGIN_EMAIL, sync: false}
+      - {key: APP_LOGIN_PASSWORD, sync: false}
+      - {key: JWT_SECRET, generateValue: true}
